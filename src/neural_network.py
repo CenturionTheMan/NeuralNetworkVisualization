@@ -404,7 +404,7 @@ def calculate_cross_entropy_cost(expected_values, real_values):
         - Does not include batch averaging; this computes cost for a single sample.
     """
     epsilon = 1e-12
-    return -sum(e * math.log(max(min(r, 1-epsilon), epsilon)) for e, r in zip(expected_values, real_values))
+    return -sum(e * math.log(max(min(r, 1-epsilon), epsilon)) for e, r in zip(np.ravel(expected_values), np.ravel(real_values)))
 
 
 def softmax(x):
