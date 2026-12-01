@@ -98,7 +98,7 @@ To check that the network works correctly, it was trained 100 times with a struc
 64-32-10 neurons, a learning rate of 0.01 and 10 epochs.
 After every epoch, the accuracy was measured on the test set (20% of the data).
 
-<img width="800" height="450" alt="const-vs-squared" src="https://github.com/user-attachments/assets/b0ad89e0-4195-4619-9203-f5d2b812a198" />
+<img width="850" height="547" alt="acc over time" src="https://github.com/user-attachments/assets/ab5b171d-f7ce-4234-b56e-1da67717e666" />
 
 
 | Epoch | Median accuracy |
